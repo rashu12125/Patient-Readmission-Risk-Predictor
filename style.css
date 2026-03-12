@@ -1,0 +1,96 @@
+/* --- GLOBAL FONTS & RESET --- */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Inter', sans-serif;
+    color: #1f2937;
+}
+
+/* --- DYNAMIC BACKGROUND --- */
+.stApp {
+    background-image: url("https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?q=80&w=2535&auto=format&fit=crop");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* --- GLASS CONTAINER (The Main Box) --- */
+div.block-container {
+    background-color: rgba(255, 255, 255, 0.95); /* Clean White */
+    border-radius: 16px;
+    padding: 3rem !important;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    max-width: 950px;
+    margin-top: 2rem;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+/* --- HEADERS --- */
+h1, h2, h3 {
+    color: #111827 !important;
+    font-weight: 700 !important;
+    letter-spacing: -0.025em;
+}
+
+h1 { color: #0284c7 !important; text-align: center; } /* Medical Blue */
+
+/* --- SIDEBAR --- */
+[data-testid="stSidebar"] {
+    background-color: #f8fafc;
+    border-right: 1px solid #e2e8f0;
+}
+
+[data-testid="stSidebar"] h1 {
+    font-size: 1.5rem !important;
+    color: #0f172a !important;
+    text-align: left !important;
+}
+
+/* --- BUTTONS (Modern Blue) --- */
+div.stButton > button {
+    width: 100%;
+    border-radius: 8px;
+    font-weight: 600;
+    padding: 0.75rem 1rem;
+    background-color: #0284c7;
+    color: white;
+    border: none;
+    transition: all 0.2s;
+}
+
+div.stButton > button:hover {
+    background-color: #0369a1;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+/* --- INPUT FIELDS --- */
+.stTextInput input, .stNumberInput input, .stSelectbox div[data-baseweb="select"] {
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    padding: 0.5rem;
+}
+
+/* --- REPORT SPECIFIC STYLES --- */
+.report-header {
+    display: flex;
+    align-items: center;
+    border-bottom: 2px solid #e5e7eb;
+    padding-bottom: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.risk-badge {
+    padding: 1rem 2rem;
+    border-radius: 9999px;
+    font-size: 2rem;
+    font-weight: 800;
+    color: white;
+    display: inline-block;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+
+/* --- HIDE MENU --- */
+#MainMenu {visibility: hidden;}
+footer {visibility: hidden;}
+header {visibility: hidden;}
